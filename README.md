@@ -42,10 +42,7 @@ Building software that solves real-world problems while crafting intuitive user 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    src="https://ghstats.dev/api/card?username=HasiniIsurindi&bg=001A0D&text=FFFFFF&title_color=00FF66&icon_color=00FF66&border_color=00FF66"
-    alt="Hasini's GitHub Stats"
-  />
+  <img src="https://ghstats.dev/api/card?username=HasiniIsurindi&bg=001A0D&text=FFFFFF&title_color=00FF66&icon_color=00FF66&border_color=00FF66" alt="GitHub Stats"/>
 </p>
 
 ---
@@ -65,12 +62,11 @@ Building software that solves real-world problems while crafting intuitive user 
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=HasiniIsurindi&bg_color=000000&color=00FF66&line=00FF66&point=FFFFFF&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=HasiniIsurindi&bg_color=000000&color=00FF66&line=00FF66&point=FFFFFF&area=true&hide_border=true"
     width="100%"
-    alt="Hasini's GitHub Contribution Graph"
+    alt="Hasini's Contribution Graph"
   />
 </p>
-
 ---
 
 ## 🌱 Current Projects
