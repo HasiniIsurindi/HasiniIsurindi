@@ -58,6 +58,7 @@ Building software that solves real-world problems while crafting intuitive user 
 
 ## 📊 GitHub Statistics
 
+<p align="center">
 <table>
   <tr>
     <td width="60%">
@@ -76,7 +77,7 @@ Building software that solves real-world problems while crafting intuitive user 
     </td>
   </tr>
 </table>
-
+</p>
 
 ---
 
