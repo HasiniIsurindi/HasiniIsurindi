@@ -40,7 +40,8 @@ Building software that solves real-world problems while crafting intuitive user 
 ---
 ## 📊 GitHub Stats
 
- <table>
+<p align="center">
+<table align="center">
    <tr>
      <td width="60%">
        <img
@@ -58,6 +59,7 @@ Building software that solves real-world problems while crafting intuitive user 
      </td>
    </tr>
  </table>
+</p>
 
 ---
 
