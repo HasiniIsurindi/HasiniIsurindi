@@ -42,7 +42,10 @@ Building software that solves real-world problems while crafting intuitive user 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=HasiniIsurindi&bg=001A0D&text=FFFFFF&title_color=00FF66&icon_color=00FF66&border_color=00FF66"/>
+  <img
+    src="https://ghstats.dev/api/card?username=HasiniIsurindi&bg=001A0D&text=FFFFFF&title_color=00FF66&icon_color=00FF66&border_color=00FF66"
+    alt="Hasini's GitHub Stats"
+  />
 </p>
 
 ---
@@ -50,14 +53,23 @@ Building software that solves real-world problems while crafting intuitive user 
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HasiniIsurindi&theme=chartreuse-dark&border_color=00FF66&v=2"/>
+  <img
+    src="https://streak-stats.demolab.com/?user=HasiniIsurindi&theme=chartreuse-dark&hide_border=false&border=00FF66"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
 
 ## 📈 Contribution Graph
 
-![Hasini's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=HasiniIsurindi&theme=github-dark&bg_color=000000&color=00FF66&line=00FF66&point=FFFFFF&hide_border=true)
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=HasiniIsurindi&bg_color=000000&color=00FF66&line=00FF66&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="Hasini's GitHub Contribution Graph"
+  />
+</p>
 
 ---
 
