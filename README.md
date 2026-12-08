@@ -41,42 +41,25 @@ Building software that solves real-world problems while crafting intuitive user 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=HasiniIsurindi&show_icons=true&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&icon_color=00FF66&border_color=00FF66"
-    alt="Hasini's GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=HasiniIsurindi&layout=compact&langs_count=8&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&border_color=00FF66"
-    alt="Top Languages"
-  />
-</p>
-
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-<table>
-  <tr>
-    <td width="60%">
-      <img
-        src="https://github-stats-extended.vercel.app/api?username=HasiniIsurindi&show_icons=true&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&icon_color=00FF66&border_color=00FF66"
-        alt="GitHub Stats"
-        width="100%"
-      />
-    </td>
-    <td width="40%">
-      <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=HasiniIsurindi&layout=compact&langs_count=8&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&border_color=00FF66"
-        alt="Top Languages"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
+  
+ <table>
+   <tr>
+     <td width="60%">
+       <img
+         src="https://github-stats-extended.vercel.app/api?username=HasiniIsurindi&show_icons=true&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&icon_color=00FF66&border_color=00FF66"
+         alt="GitHub Stats"
+         width="100%"
+       />
+     </td>
+     <td width="40%">
+       <img
+         src="https://github-stats-extended.vercel.app/api/top-langs/?username=HasiniIsurindi&layout=compact&langs_count=8&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&border_color=00FF66"
+         alt="Top Languages"
+         width="100%"
+       />
+     </td>
+   </tr>
+ </table>
 </p>
 
 ---
