@@ -41,11 +41,6 @@ Building software that solves real-world problems while crafting intuitive user 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=HasiniIsurindi&bg=001A0D&text=FFFFFF&title_color=00FF66&icon_color=00FF66&border_color=00FF66"/>
-</p>
----
-
-<p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=HasiniIsurindi&show_icons=true&bg_color=001A0D&title_color=00FF66&text_color=FFFFFF&icon_color=00FF66&border_color=00FF66"
     alt="Hasini's GitHub Stats"
